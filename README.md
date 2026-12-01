@@ -153,7 +153,7 @@ python [MAIN-FILE-NAME].py
 
 <h1 align="center">👤 AUTHOR</h1>
 
-<h2 align="center">Muhammad Arshad</h2>
+<h2 align="center">Alpha</h2>
 
 <p align="center">Computer Science student, interested in cybersecurity.</p>
 
